@@ -1,9 +1,9 @@
-## Navigation
-### Installation
+# Navigation
+## Installation
 * [`Maven Installation`]()
 * [`JAR Installation`]()
 
-### General
+## General
 * [`Messages`]()
   * [`Title`]()
   * [`Action bar`]()
