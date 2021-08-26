@@ -1,11 +1,12 @@
-# Navigation
-## Installation
+# Installation
 - [Maven Installation]()
 - [JAR Installation]()
 
-## General
-- [Messages]()
-  - [Title]()
-  - [Action bar]()
-  - [Boss bar]()
-- [Tab list]()
+# General
+* [`Schedulers`](https://github.com/Obyvante/DuckLibrary/wiki/Schedulers)
+* [`Events`]()
+* [`Packets`]()
+* [`Utils`]()
+  * [`Location`]()
+  * [`Vector`]()
+  * [`Number`]()
