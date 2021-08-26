@@ -1,12 +1,12 @@
 # Installation
-- [Maven Installation]()
-- [JAR Installation]()
+* [`Maven Installation`](https://github.com/Obyvante/DuckLibrary/wiki/Maven-Installation)
+* [`JAR Installation`](https://github.com/Obyvante/DuckLibrary/wiki/JAR-Installation)
 
-# General
+# Documentation
 * [`Schedulers`](https://github.com/Obyvante/DuckLibrary/wiki/Schedulers)
-* [`Events`]()
-* [`Packets`]()
-* [`Utils`]()
-  * [`Location`]()
-  * [`Vector`]()
-  * [`Number`]()
+* [`Events`](https://github.com/Obyvante/DuckLibrary/wiki/Events)
+* [`Packets`](https://github.com/Obyvante/DuckLibrary/wiki/Packets)
+* [`Utils`](https://github.com/Obyvante/DuckLibrary/wiki/Utils)
+  * [`Location`](https://github.com/Obyvante/DuckLibrary/wiki/Utils/Location)
+  * [`Vector`](https://github.com/Obyvante/DuckLibrary/wiki/Utils/Vector)
+  * [`Number`](https://github.com/Obyvante/DuckLibrary/wiki/Utils/Number)
