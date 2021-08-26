@@ -2,18 +2,17 @@
   <img src="https://imgur.com/BwOX9Pw.png">
 </p>
 
-You can select a category to see from navigation section.
+🔒**NOTE:** This wiki is currently in-progress. You may consider checking [Javadoc]() during the process.
 
-🔒**NOTE:** Wiki is currently in-progress. You may consider checking [Javadoc]() during the process.
-
-# Navigation
-## Installation
+# Installation
 * [`Maven Installation`]()
 * [`JAR Installation`]()
 
-## General
-* [`Messages`]()
-  * [`Title`]()
-  * [`Action bar`]()
-  * [`Boss bar`]()
-* [`Tab list`]()
+# Documentation
+* [`Schedulers`]()
+* [`Events`]()
+* [`Packets`]()
+* [`Utils`]()
+  * [`Location`]()
+  * [`Vector`]()
+  * [`Number`]()
