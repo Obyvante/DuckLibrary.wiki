@@ -9,7 +9,7 @@
 * [`JAR Installation`]()
 
 # Documentation
-* [`Schedulers`]()
+* [`Schedulers`](https://github.com/Obyvante/DuckLibrary/wiki/Schedulers)
 * [`Events`]()
 * [`Packets`]()
 * [`Utils`]()
