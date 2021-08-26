@@ -1,4 +1,4 @@
-It is basic scheduler builder for your server. It just make schedulers more easier to use and understandable.
+It only makes schedulers more easier to use and understandable.
 
 For building sync scheduler, you can use;
 ```java
