@@ -17,6 +17,6 @@ DuckLibrary.createSyncScheduler()
         .after(10, TimeUnit.SECONDS)
         .every(1, TimeUnit.SECONDS)
         .run(() -> {
-            Bukkit.getOnlinePlayers().forEach(player -> player.sendMessage("Ducks are best!"));
+            Bukkit.getOnlinePlayers().forEach(player -> player.sendMessage("Ducks are the best animal!"));
         });
 ```
